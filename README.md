@@ -25,18 +25,18 @@ MLE-Skill/
 
 ## Skill Index
 
-| Category | Skill | Name | Scope |
-|---|---|---|---|
-| **Training** | [PyTorch](skills/training/pytorch/SKILL.md) | `mle-pytorch` | DDP, FSDP2, AMP, `torch.compile`, memory & gradient debugging |
-| **Training** | [DeepSpeed](skills/training/deepspeed/SKILL.md) | `mle-deepspeed` | ZeRO-1/2/3, CPU/NVMe offload, activation checkpointing, throughput tuning |
-| **Training** | [Megatron](skills/training/megatron/SKILL.md) | `mle-megatron` | 3D/5D parallelism (TP/PP/DP/CP/EP), sequence parallelism, overlap |
-| **Training** | [PEFT](skills/training/peft/SKILL.md) | `mle-peft` | LoRA, QLoRA, DoRA, target module selection, adapter merging |
-| **Training** | [ms-swift](skills/training/ms-swift/SKILL.md) | `mle-ms-swift` | SFT, DPO, GRPO, multimodal & LoRA/full-param post-training CLI |
-| **Training** | [verl](skills/training/verl/SKILL.md) | `mle-verl` | HybridFlow RLHF/RLVR, PPO/GRPO/DAPO, rollout-actor placement |
-| **Inference** | [vLLM](skills/inference/vllm/SKILL.md) | `mle-vllm` | PagedAttention, continuous batching, prefix caching, TP/PP serving |
-| **Inference** | [SGLang](skills/inference/sglang/SKILL.md) | `mle-sglang` | RadixAttention, constrained decoding, multi-turn agent & router serving |
-| **Harness** | [Codex](skills/harness/codex/SKILL.md) | `mle-codex` | `AGENTS.md`, sandboxed execution, patch workflows, non-interactive CI runs |
-| **Harness** | [Claude Code](skills/harness/claude-code/SKILL.md) | `mle-claude-code` | `CLAUDE.md`, hooks, subagents, MCP integration, headless automation |
+| Category | Skill | Name | Scope | Last Audited |
+|---|---|---|---|---|
+| **Training** | [PyTorch](skills/training/pytorch/SKILL.md) | `mle-pytorch` | DDP, FSDP2, AMP, `torch.compile`, memory & gradient debugging | Pending |
+| **Training** | [DeepSpeed](skills/training/deepspeed/SKILL.md) | `mle-deepspeed` | ZeRO-1/2/3, CPU/NVMe offload, activation checkpointing, throughput tuning | Pending |
+| **Training** | [Megatron](skills/training/megatron/SKILL.md) | `mle-megatron` | 3D/5D parallelism (TP/PP/DP/CP/EP), sequence parallelism, overlap | Pending |
+| **Training** | [PEFT](skills/training/peft/SKILL.md) | `mle-peft` | LoRA, QLoRA, DoRA, target module selection, adapter merging | Pending |
+| **Training** | [ms-swift](skills/training/ms-swift/SKILL.md) | `mle-ms-swift` | SFT, DPO, GRPO, multimodal & LoRA/full-param post-training CLI | Pending |
+| **Training** | [verl](skills/training/verl/SKILL.md) | `mle-verl` | HybridFlow RLHF/RLVR, PPO/GRPO/DAPO, rollout-actor placement | Pending |
+| **Inference** | [vLLM](skills/inference/vllm/SKILL.md) | `mle-vllm` | PagedAttention, continuous batching, prefix caching, TP/PP serving | Pending |
+| **Inference** | [SGLang](skills/inference/sglang/SKILL.md) | `mle-sglang` | RadixAttention, constrained decoding, multi-turn agent & router serving | Pending |
+| **Harness** | [Codex](skills/harness/codex/SKILL.md) | `mle-codex` | `AGENTS.md`, sandboxed execution, patch workflows, non-interactive CI runs | Pending |
+| **Harness** | [Claude Code](skills/harness/claude-code/SKILL.md) | `mle-claude-code` | `CLAUDE.md`, hooks, subagents, MCP integration, headless automation | Pending |
 
 ## Usage as Agent Skills
 
